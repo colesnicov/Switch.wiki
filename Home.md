@@ -1,1 +1,2 @@
-Welcome to the Switch wiki!
+
+[[Něco o verzování|verzování]]
